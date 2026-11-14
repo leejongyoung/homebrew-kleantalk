@@ -1,6 +1,6 @@
 cask "kleantalk" do
-  version "1.11.2"
-  sha256 "8940e616a29d73cb2c02ed0692399ef5038f4411ad1176f0e30f87ddc2ff5cc7"
+  version "1.12.0"
+  sha256 "6596430c0bb922fcd664ffd49a93ec5c80af4c3e6cca54e05b2b45b3c01efd24"
 
   url "https://github.com/leejongyoung/KleanTalk/releases/download/v#{version}/KleanTalk.dmg"
   name "KleanTalk"
